@@ -1,2 +1,2 @@
 def get_code() -> int:
-    return 503
+    return 200
